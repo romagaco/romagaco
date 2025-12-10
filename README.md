@@ -36,7 +36,7 @@
 
 <p align="center" style="margin-bottom: 20px;">
   <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=romagaco" alt="romagaco" />
+  <img src="https://github-profile-trophy.vercel.app/?username=romagaco" alt="romagaco" />
   </a>
 </p>
 
